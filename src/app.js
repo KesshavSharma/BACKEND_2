@@ -23,6 +23,12 @@ app.post('/create-post', upload.single('image'), async (req,res)=>{
 
 });
 
+app.get('/notes', async (req,res)=>{
+        const posts = await postModel.find();
 
+        return res.status(200).json({
+        message : "lere ladle lele",
+        posts});	
+});
 
 module.exports = app

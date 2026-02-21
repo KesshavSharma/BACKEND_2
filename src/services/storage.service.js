@@ -1,8 +1,7 @@
 const Imagekit = require('@imagekit/nodejs');
 const imagekit = new Imagekit({
-     privateKey :'private_3sKoBhhCsYwDYR89pYX6V+Ni2F8=',
-     publicKey : 'public_CjcZWkc+73XwEiLt9uQfnQPl0ao=',
-     urlEndpoint :'https://ik.imagekit.io/kukkucoder'
+     privateKey :process.env.IMAGEKIT_PRIVATE_KEY,
+     
 });
 
 async function uploadFiles(buffer){
